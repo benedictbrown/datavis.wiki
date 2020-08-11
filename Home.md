@@ -1,4 +1,4 @@
-This wiki gives an introduction to the necessary languages and libraries to use d3.
+This wiki gives an introduction to the necessary languages and libraries to use d3.  It assumes you know how to program in a C-like language (C or Java) and/or python and/or a functional language (racket/scheme/lisp in particular).
 
 Table of Contents:
 * **HTML:** Hypertext Markup Language is the file format for web pages.  Officially, the *content* and *structure* of a web page goes in the HTML file, but not the *appearance*.  Appearance information is supposed to be stored in CSS files in mode web pages.  However, HTML files usually also store a lot of appearance information; partly this is because HTML had lots of support for storing appearance before CSS was created, and partly because it is often more convenient to put it directly in HTML.  HTML isn't a programming language--it doesn't have variables, if statements, etc.--so the logic to create any kind of interactivity has to be written in javascript.
