@@ -33,7 +33,7 @@ Click the gear icon in the lower left of the VSCode window and select Settings. 
 
 ### Setting up projects
 
-For every project in this class, you'll need to do the following steps to get style checking set up:
+For every project in this class, you'll need to do the following steps to get style checking set up (based on [this page](https://medium.com/@samailabalap/setting-up-eslint-on-vs-code-with-airbnb-javascript-style-guide-4d9936897f03)):
 
 - Create a directory/folder for the project.  The VSCode file browser has an icon to create folders, but you can also create them in the terminal or any other fashion that you like.
 - Open a terminal in the directory you created.  You can do this inside VSCode by right-clicking the folder in the file browser and selecting "Open Integrated Terminal."  On Mac and Linux, this will open your default terminal, usually bash.  On Windows, it will open PowerShell by default.  If you install the Windows Subsystem for Linux (recommended), you can use the Remote - WSL extension to use VSCode conveniently with it.
