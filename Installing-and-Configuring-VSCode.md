@@ -24,6 +24,7 @@ you're better off installing things via brew than via stand-alone installers whe
 ### Installing Node.js and VSCode on Windows
 
 - [Download Node.js from the web site](https://nodejs.org/en/download/).  We recommend the LTS (long-term support) version rather than the current version.  During installation, allow node to automatically download and install the necessary build tools.  Installation may take 10-15 minutes and requires you to click buttons several times, but it's otherwise pretty automated.
+- Log out and log back in, or restart Windows.  This seems to be necessary for Windows to update your system path to include node.
 - [Download and install Visual Studio Code](https://code.visualstudio.com/Download).  It's up to you whether to associate know file types and other options.
 
 ### Configuring VSCode
@@ -37,4 +38,13 @@ For every project in this class, you'll need to do the following steps to get st
 - Create a directory/folder for the project.  The VSCode file browser has an icon to create folders, but you can also create them in the terminal or any other fashion that you like.
 - Open a terminal in the directory you created.  You can do this inside VSCode by right-clicking the folder in the file browser and selecting "Open Integrated Terminal."  On Mac and Linux, this will open your default terminal, usually bash.  On Windows, it will open PowerShell by default.  If you install the Windows Subsystem for Linux (recommended), you can use the Remote - WSL extension to use VSCode conveniently with it.
 - Type `npm init --yes` to create a skeleton node project.  This is roughly equivalent to creating a simple, default makefile.  If you prefer to use yarn rather than npm, that's fine.  If you don't know what yarn is, that's fine too.
-- Type ``
+- Type `npm install eslint eslint-config-airbnb-base eslint-plugin-import -d` to install a private copy of ESLint and the AirBnB style for this project.  You can also install these things globally, but it's safer to install separate copies in each project to avoid version conflicts.
+- Create a file name `.eslintrc` (note the leading .) in the project directory, with the following contents (or copy it from one of your other projects):
+
+```javascript
+module.exports = {
+ "extends" : "airbnb-base"
+}
+```
+
+- Now you're good to go.  Visual Studio Code should automatically style check any javascript file you edit in the project directory using the AirBnB rules.
