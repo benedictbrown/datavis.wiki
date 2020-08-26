@@ -49,6 +49,6 @@ module.exports = {
 
 - As an alternative to the previous steps, you can copy the `package.json` and `.eslintrc` files from an existing project that you configured with these rules, or download the `skel` directory from the [datavis repo](https://github.com/benedictbrown/datavis/tree/20fa) to use as a starting point.  In either case you need to run `npm install` in the project directory to download ESLint.
 
-- Now you're good to go.  Visual Studio Code should automatically style check any javascript file you edit in the project directory using the AirBnB rules.  You may get a prompt like the dialog below when you start editing your first file in the project.  You should click "Yes" to authorize access to ESLint.
+- Now you're good to go.  Visual Studio Code should automatically style check any javascript file you edit in the project directory using the AirBnB rules.  You may get a prompt like the dialog below when you start editing your first file in the project.  You should click "Allow" to authorize access to ESLint.
 
 ![Approve ESLint dialog](https://raw.githubusercontent.com/benedictbrown/datavis/wiki/allow_eslint.png)
