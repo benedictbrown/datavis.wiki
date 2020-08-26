@@ -29,7 +29,12 @@ you're better off installing things via brew than via stand-alone installers whe
 
 ### Configuring VSCode
 
-Click the gear icon in the lower left of the VSCode window and select Settings.  Fiddle with the settings to your heart's content.  Then click **Extensions** in the same menu.  Type **ESLint** in the search box, and install the extension.  You're welcome to explore the numerous other extensions available.  If you are used to the keyboard shortcuts in another editor, you can almost certainly find a corresponding keymap plugin for VSCode.  If you find yourself developing web applications using the Vue, React, or Angular frameworks, for example, you'll want to install the corresponding plugins.
+Click the gear icon in the lower left of the VSCode window and select Settings.
+- Fiddle with the settings to your heart's content.
+- Type "tab" into the settings search box and look for the **Editor: Tab Size** setting.  Set it to 2 to conform to the AirBnB style guide.  This will save you some grief down the road.
+- Type "eol" into the settings search box and look for the **Files: Eol" setting.  Change it to "\n" to conform to the AirBnB style guide.  This probably won't matter on mac and linux, but will save you tremendous grief on Windows.  (Historically, there are three conventions for how to mark the end of a line in text files.  Unix uses the ASCII line feed character [Ctrl-J, \n or LF].  Mac traditionally used the ASCII carriage return character [Ctrl-M, \r, or CR], although Mac OS X switched to using LF because it is based on the unix-like BSD.  Windows uses a carriage return followed by a linefeed, or CRLF, a convention that can be traced backwards through DOS and CP/M to a range of early operating systems before unix became widely established.)
+
+Now click **Extensions** in the gear menu.  Type **ESLint** in the search box, and install the extension.  You're welcome to explore the numerous other extensions available.  If you are used to the keyboard shortcuts in another editor, you can almost certainly find a corresponding keymap plugin for VSCode.  If you find yourself developing web applications using the Vue, React, or Angular frameworks, for example, you'll want to install the corresponding plugins.
 
 ### Setting up projects
 
@@ -50,6 +55,6 @@ module.exports = {
 
 - As an alternative to the previous steps, you can copy the `package.json` and `.eslintrc.js` files from an existing project that you configured with these rules, or download the `skel` directory from the [datavis repo](https://github.com/benedictbrown/datavis/tree/20fa) to use as a starting point.  In either case you need to run `npm install` in the project directory to download ESLint.
 
-- Now you're good to go.  Visual Studio Code should automatically style check any javascript file you edit in the project directory using the AirBnB rules.  You may get a prompt like the dialog below when you start editing your first file in the project.  You should click "Allow" to authorize access to ESLint.
+- Now you're good to go.  Visual Studio Code should automatically style check any javascript file you edit in the project directory using the AirBnB rules.  Any errors--and there will be lots of them--will show up in the "Problems" pane.  You may get a prompt like the dialog below when you start editing your first file in the project.  You should click "Allow" to authorize access to ESLint.
 
 ![Approve ESLint dialog](https://raw.githubusercontent.com/benedictbrown/datavis/wiki/allow_eslint.png)
