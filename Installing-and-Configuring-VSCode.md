@@ -39,15 +39,16 @@ For every project in this class, you'll need to do the following steps to get st
 - Open a terminal in the directory you created.  You can do this inside VSCode by right-clicking the folder in the file browser and selecting "Open Integrated Terminal."  On Mac and Linux, this will open your default terminal, usually bash.  On Windows, it will open PowerShell by default.  If you install the Windows Subsystem for Linux (recommended), you can use the Remote - WSL extension to use VSCode conveniently with it.
 - Type `npm init --yes` to create a skeleton node project.  This is roughly equivalent to creating a simple, default makefile.  If you prefer to use yarn rather than npm, that's fine.  If you don't know what yarn is, that's fine too.
 - Type `npm install eslint eslint-config-airbnb-base eslint-plugin-import -d` to install a private copy of ESLint and the AirBnB style for this project.  You can also install these things globally, but it's safer to install separate copies in each project to avoid version conflicts.
-- Create a file name `.eslintrc` (note the leading .) in the project directory, with the following contents (or copy it from one of your other projects):
+- Create a file name `.eslintrc.js` (note the leading .) in the project directory, with the following contents (or copy it from one of your other projects):
 
 ```javascript
 module.exports = {
- "extends" : "airbnb-base"
-}
+  extends: 'airbnb-base',
+};
+
 ```
 
-- As an alternative to the previous steps, you can copy the `package.json` and `.eslintrc` files from an existing project that you configured with these rules, or download the `skel` directory from the [datavis repo](https://github.com/benedictbrown/datavis/tree/20fa) to use as a starting point.  In either case you need to run `npm install` in the project directory to download ESLint.
+- As an alternative to the previous steps, you can copy the `package.json` and `.eslintrc.js` files from an existing project that you configured with these rules, or download the `skel` directory from the [datavis repo](https://github.com/benedictbrown/datavis/tree/20fa) to use as a starting point.  In either case you need to run `npm install` in the project directory to download ESLint.
 
 - Now you're good to go.  Visual Studio Code should automatically style check any javascript file you edit in the project directory using the AirBnB rules.  You may get a prompt like the dialog below when you start editing your first file in the project.  You should click "Allow" to authorize access to ESLint.
 
