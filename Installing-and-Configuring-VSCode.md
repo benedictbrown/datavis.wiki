@@ -39,7 +39,7 @@ For every project in this class, you'll need to do the following steps to get st
 - Open a terminal in the directory you created.  You can do this inside VSCode by right-clicking the folder in the file browser and selecting "Open Integrated Terminal."  On Mac and Linux, this will open your default terminal, usually bash.  On Windows, it will open PowerShell by default.  If you install the Windows Subsystem for Linux (recommended), you can use the Remote - WSL extension to use VSCode conveniently with it.
 - Type `npm init --yes` to create a skeleton node project.  This is roughly equivalent to creating a simple, default makefile.  If you prefer to use yarn rather than npm, that's fine.  If you don't know what yarn is, that's fine too.
 - Type `npm install eslint eslint-config-airbnb-base eslint-plugin-import -d` to install a private copy of ESLint and the AirBnB style for this project.  You can also install these things globally, but it's safer to install separate copies in each project to avoid version conflicts.
-- Create a file name `.eslintrc.js` (note the leading .) in the project directory, with the following contents (or copy it from one of your other projects):
+- Create a file name `.eslintrc.js` (note the leading .) in the project directory, with the following contents (or copy it from one of your other projects).  Be warned that this file will not show up in `ls` listings in bash (but will in PowerShell) because files that start with a . are treated as hidden.  Use `ls -a` to show them in the terminal.
 
 ```javascript
 module.exports = {
